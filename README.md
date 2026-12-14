@@ -16,7 +16,7 @@ A simple Student Management System built using Node.js, Express, SQLite, HTML, C
 
 \- Input Validation
 
-wq- SQLite Database Storage
+SQLite Database Storage
 
 
 
